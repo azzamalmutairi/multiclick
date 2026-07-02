@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Build artifacts / binaries
+*.bin
+*.bak
+dist/
+build/
+*.egg-info/
+
+# Runtime state (kept in ~/.config, but ignore any local copies)
+config.json
+mouse_modes.json
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store

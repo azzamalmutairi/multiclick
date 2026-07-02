@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Multiclick
+Name[ar]=مضاعِف الضغطات
+Comment=Turn one mouse click into many (per-button click multiplier)
+Comment[ar]=تحويل ضغطة الماوس الواحدة إلى عدة ضغطات
+Exec=multiclick
+Icon=input-mouse
+Terminal=false
+Categories=Utility;Settings;
+StartupNotify=true
